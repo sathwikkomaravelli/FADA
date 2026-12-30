@@ -1,0 +1,307 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-30T08:32:01.039773+00:00",
+    "csv_source": "students.csv",
+    "supplementary_source": "rest_api:https://jsonplaceholder.typicode.com/users",
+    "subjects": [
+      "math",
+      "physics",
+      "chemistry",
+      "computer_science",
+      "english"
+    ],
+    "max_marks_per_subject": 100,
+    "pass_threshold_percent": 40.0
+  },
+  "summary": {
+    "total_students": 10,
+    "passed_count": 9,
+    "failed_count": 1,
+    "average_total": 368.6,
+    "average_percentage": 73.72,
+    "top_scorer": {
+      "student_id": 4,
+      "name": "Sneha Nair",
+      "total": 471,
+      "percentage": 94.2,
+      "grade": "A+"
+    },
+    "lowest_scorer": {
+      "student_id": 7,
+      "name": "Vikram Patel",
+      "total": 209,
+      "percentage": 41.8,
+      "grade": "D"
+    },
+    "grade_distribution": {
+      "A+": 1,
+      "A": 4,
+      "B+": 1,
+      "B": 2,
+      "C": 1,
+      "D": 1
+    }
+  },
+  "students": [
+    {
+      "student_id": 1,
+      "name": "Aarav Sharma",
+      "department": "CSE",
+      "marks": {
+        "math": 92,
+        "physics": 88,
+        "chemistry": 85,
+        "computer_science": 95,
+        "english": 89
+      },
+      "total": 449,
+      "max_total": 500,
+      "percentage": 89.8,
+      "grade": "A",
+      "status": "Pass",
+      "supplementary_info": {
+        "api_profile_id": 1,
+        "username": "Bret",
+        "email": "Sincere@april.biz",
+        "phone": "1-770-736-8031 x56442",
+        "website": "hildegard.org",
+        "city": "Gwenborough",
+        "company": "Romaguera-Crona"
+      }
+    },
+    {
+      "student_id": 2,
+      "name": "Diya Reddy",
+      "department": "ECE",
+      "marks": {
+        "math": 78,
+        "physics": 82,
+        "chemistry": 74,
+        "computer_science": 80,
+        "english": 86
+      },
+      "total": 400,
+      "max_total": 500,
+      "percentage": 80.0,
+      "grade": "A",
+      "status": "Pass",
+      "supplementary_info": {
+        "api_profile_id": 2,
+        "username": "Antonette",
+        "email": "Shanna@melissa.tv",
+        "phone": "010-692-6593 x09125",
+        "website": "anastasia.net",
+        "city": "Wisokyburgh",
+        "company": "Deckow-Crist"
+      }
+    },
+    {
+      "student_id": 3,
+      "name": "Rohan Verma",
+      "department": "CSE",
+      "marks": {
+        "math": 65,
+        "physics": 70,
+        "chemistry": 68,
+        "computer_science": 72,
+        "english": 64
+      },
+      "total": 339,
+      "max_total": 500,
+      "percentage": 67.8,
+      "grade": "B",
+      "status": "Pass",
+      "supplementary_info": {
+        "api_profile_id": 3,
+        "username": "Samantha",
+        "email": "Nathan@yesenia.net",
+        "phone": "1-463-123-4447",
+        "website": "ramiro.info",
+        "city": "McKenziehaven",
+        "company": "Romaguera-Jacobson"
+      }
+    },
+    {
+      "student_id": 4,
+      "name": "Sneha Nair",
+      "department": "IT",
+      "marks": {
+        "math": 96,
+        "physics": 94,
+        "chemistry": 91,
+        "computer_science": 98,
+        "english": 92
+      },
+      "total": 471,
+      "max_total": 500,
+      "percentage": 94.2,
+      "grade": "A+",
+      "status": "Pass",
+      "supplementary_info": {
+        "api_profile_id": 4,
+        "username": "Karianne",
+        "email": "Julianne.OConner@kory.org",
+        "phone": "493-170-9623 x156",
+        "website": "kale.biz",
+        "city": "South Elvis",
+        "company": "Robel-Corkery"
+      }
+    },
+    {
+      "student_id": 5,
+      "name": "Karthik Rao",
+      "department": "EEE",
+      "marks": {
+        "math": 54,
+        "physics": 48,
+        "chemistry": 52,
+        "computer_science": 60,
+        "english": 58
+      },
+      "total": 272,
+      "max_total": 500,
+      "percentage": 54.4,
+      "grade": "C",
+      "status": "Pass",
+      "supplementary_info": {
+        "api_profile_id": 5,
+        "username": "Kamren",
+        "email": "Lucio_Hettinger@annie.ca",
+        "phone": "(254)954-1289",
+        "website": "demarco.info",
+        "city": "Roscoeview",
+        "company": "Keebler LLC"
+      }
+    },
+    {
+      "student_id": 6,
+      "name": "Meera Iyer",
+      "department": "CSE",
+      "marks": {
+        "math": 84,
+        "physics": 79,
+        "chemistry": 82,
+        "computer_science": 88,
+        "english": 81
+      },
+      "total": 414,
+      "max_total": 500,
+      "percentage": 82.8,
+      "grade": "A",
+      "status": "Pass",
+      "supplementary_info": {
+        "api_profile_id": 6,
+        "username": "Leopoldo_Corkery",
+        "email": "Karley_Dach@jasper.info",
+        "phone": "1-477-935-8478 x6430",
+        "website": "ola.org",
+        "city": "South Christy",
+        "company": "Considine-Lockman"
+      }
+    },
+    {
+      "student_id": 7,
+      "name": "Vikram Patel",
+      "department": "ME",
+      "marks": {
+        "math": 39,
+        "physics": 42,
+        "chemistry": 35,
+        "computer_science": 45,
+        "english": 48
+      },
+      "total": 209,
+      "max_total": 500,
+      "percentage": 41.8,
+      "grade": "D",
+      "status": "Fail",
+      "supplementary_info": {
+        "api_profile_id": 7,
+        "username": "Elwyn.Skiles",
+        "email": "Telly.Hoeger@billy.biz",
+        "phone": "210.067.6132",
+        "website": "elvis.io",
+        "city": "Howemouth",
+        "company": "Johns Group"
+      }
+    },
+    {
+      "student_id": 8,
+      "name": "Ananya Gupta",
+      "department": "IT",
+      "marks": {
+        "math": 73,
+        "physics": 76,
+        "chemistry": 71,
+        "computer_science": 79,
+        "english": 75
+      },
+      "total": 374,
+      "max_total": 500,
+      "percentage": 74.8,
+      "grade": "B+",
+      "status": "Pass",
+      "supplementary_info": {
+        "api_profile_id": 8,
+        "username": "Maxime_Nienow",
+        "email": "Sherwood@rosamond.me",
+        "phone": "586.493.6943 x140",
+        "website": "jacynthe.com",
+        "city": "Aliyaview",
+        "company": "Abernathy Group"
+      }
+    },
+    {
+      "student_id": 9,
+      "name": "Siddharth Joshi",
+      "department": "ECE",
+      "marks": {
+        "math": 89,
+        "physics": 91,
+        "chemistry": 86,
+        "computer_science": 84,
+        "english": 90
+      },
+      "total": 440,
+      "max_total": 500,
+      "percentage": 88.0,
+      "grade": "A",
+      "status": "Pass",
+      "supplementary_info": {
+        "api_profile_id": 9,
+        "username": "Delphine",
+        "email": "Chaim_McDermott@dana.io",
+        "phone": "(775)976-6794 x41206",
+        "website": "conrad.com",
+        "city": "Bartholomebury",
+        "company": "Yost and Sons"
+      }
+    },
+    {
+      "student_id": 10,
+      "name": "Pooja Menon",
+      "department": "CSE",
+      "marks": {
+        "math": 61,
+        "physics": 58,
+        "chemistry": 63,
+        "computer_science": 67,
+        "english": 69
+      },
+      "total": 318,
+      "max_total": 500,
+      "percentage": 63.6,
+      "grade": "B",
+      "status": "Pass",
+      "supplementary_info": {
+        "api_profile_id": 10,
+        "username": "Moriah.Stanton",
+        "email": "Rey.Padberg@karina.biz",
+        "phone": "024-648-3804",
+        "website": "ambrose.net",
+        "city": "Lebsackbury",
+        "company": "Hoeger LLC"
+      }
+    }
+  ]
+}
