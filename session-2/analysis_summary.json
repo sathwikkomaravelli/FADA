@@ -1,0 +1,434 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-30T08:43:48.060068+00:00",
+    "input_csv": "titanic.csv",
+    "cleaned_csv": "titanic_cleaned.csv"
+  },
+  "inspection_before": {
+    "rows": 891,
+    "columns": 12,
+    "column_names": [
+      "PassengerId",
+      "Survived",
+      "Pclass",
+      "Name",
+      "Sex",
+      "Age",
+      "SibSp",
+      "Parch",
+      "Ticket",
+      "Fare",
+      "Cabin",
+      "Embarked"
+    ],
+    "dtypes": {
+      "PassengerId": "int64",
+      "Survived": "int64",
+      "Pclass": "int64",
+      "Name": "str",
+      "Sex": "str",
+      "Age": "float64",
+      "SibSp": "int64",
+      "Parch": "int64",
+      "Ticket": "str",
+      "Fare": "float64",
+      "Cabin": "str",
+      "Embarked": "str"
+    },
+    "missing_counts": {
+      "PassengerId": 0,
+      "Survived": 0,
+      "Pclass": 0,
+      "Name": 0,
+      "Sex": 0,
+      "Age": 177,
+      "SibSp": 0,
+      "Parch": 0,
+      "Ticket": 0,
+      "Fare": 0,
+      "Cabin": 687,
+      "Embarked": 2
+    },
+    "missing_percentages": {
+      "PassengerId": 0.0,
+      "Survived": 0.0,
+      "Pclass": 0.0,
+      "Name": 0.0,
+      "Sex": 0.0,
+      "Age": 19.87,
+      "SibSp": 0.0,
+      "Parch": 0.0,
+      "Ticket": 0.0,
+      "Fare": 0.0,
+      "Cabin": 77.1,
+      "Embarked": 0.22
+    },
+    "total_missing_cells": 866,
+    "duplicate_rows": 0,
+    "memory_usage_bytes": 292464
+  },
+  "cleaning_log": {
+    "rows_before": 891,
+    "rows_after": 891,
+    "exact_duplicates_removed": 0,
+    "near_duplicates_detected": 0,
+    "missing_before": {
+      "Age": 177,
+      "Cabin": 687,
+      "Embarked": 2
+    },
+    "missing_after_total": 0,
+    "imputations": {
+      "Age": {
+        "count": 177,
+        "strategy": "median by (Pclass, Sex)"
+      },
+      "Fare": {
+        "count": 0,
+        "strategy": "median by Pclass"
+      },
+      "Embarked": {
+        "count": 2,
+        "strategy": "mode (S)"
+      },
+      "Cabin": {
+        "count": 687,
+        "strategy": "filled with 'Unknown' + extracted Deck & HasCabin"
+      }
+    }
+  },
+  "inspection_after": {
+    "rows": 891,
+    "columns": 19,
+    "column_names": [
+      "PassengerId",
+      "Survived",
+      "Pclass",
+      "Name",
+      "Sex",
+      "Age",
+      "SibSp",
+      "Parch",
+      "Ticket",
+      "Fare",
+      "Cabin",
+      "Embarked",
+      "HasCabin",
+      "Deck",
+      "FamilySize",
+      "IsAlone",
+      "FarePerPerson",
+      "AgeGroup",
+      "SurvivedLabel"
+    ],
+    "dtypes": {
+      "PassengerId": "int32",
+      "Survived": "int8",
+      "Pclass": "category",
+      "Name": "string",
+      "Sex": "category",
+      "Age": "float64",
+      "SibSp": "int32",
+      "Parch": "int32",
+      "Ticket": "string",
+      "Fare": "float64",
+      "Cabin": "string",
+      "Embarked": "category",
+      "HasCabin": "bool",
+      "Deck": "category",
+      "FamilySize": "int32",
+      "IsAlone": "bool",
+      "FarePerPerson": "float64",
+      "AgeGroup": "category",
+      "SurvivedLabel": "category"
+    },
+    "missing_counts": {
+      "PassengerId": 0,
+      "Survived": 0,
+      "Pclass": 0,
+      "Name": 0,
+      "Sex": 0,
+      "Age": 0,
+      "SibSp": 0,
+      "Parch": 0,
+      "Ticket": 0,
+      "Fare": 0,
+      "Cabin": 0,
+      "Embarked": 0,
+      "HasCabin": 0,
+      "Deck": 0,
+      "FamilySize": 0,
+      "IsAlone": 0,
+      "FarePerPerson": 0,
+      "AgeGroup": 0,
+      "SurvivedLabel": 0
+    },
+    "missing_percentages": {
+      "PassengerId": 0.0,
+      "Survived": 0.0,
+      "Pclass": 0.0,
+      "Name": 0.0,
+      "Sex": 0.0,
+      "Age": 0.0,
+      "SibSp": 0.0,
+      "Parch": 0.0,
+      "Ticket": 0.0,
+      "Fare": 0.0,
+      "Cabin": 0.0,
+      "Embarked": 0.0,
+      "HasCabin": 0.0,
+      "Deck": 0.0,
+      "FamilySize": 0.0,
+      "IsAlone": 0.0,
+      "FarePerPerson": 0.0,
+      "AgeGroup": 0.0,
+      "SurvivedLabel": 0.0
+    },
+    "total_missing_cells": 0,
+    "duplicate_rows": 0,
+    "memory_usage_bytes": 211745
+  },
+  "analysis": {
+    "overall_survival_rate_pct": 38.38,
+    "filters": {
+      "first_class_female_survivors_count": 91,
+      "children_under_18_count": 113,
+      "children_survival_rate_pct": 53.98,
+      "high_fare_100_plus_count": 53
+    },
+    "top_10_fares": [
+      {
+        "PassengerId": 259,
+        "Name": "Ward, Miss. Anna",
+        "Pclass": 1,
+        "Sex": "female",
+        "Age": 35.0,
+        "Fare": 512.33,
+        "SurvivedLabel": "Yes"
+      },
+      {
+        "PassengerId": 738,
+        "Name": "Lesurer, Mr. Gustave J",
+        "Pclass": 1,
+        "Sex": "male",
+        "Age": 35.0,
+        "Fare": 512.33,
+        "SurvivedLabel": "Yes"
+      },
+      {
+        "PassengerId": 680,
+        "Name": "Cardeza, Mr. Thomas Drake Martinez",
+        "Pclass": 1,
+        "Sex": "male",
+        "Age": 36.0,
+        "Fare": 512.33,
+        "SurvivedLabel": "Yes"
+      },
+      {
+        "PassengerId": 28,
+        "Name": "Fortune, Mr. Charles Alexander",
+        "Pclass": 1,
+        "Sex": "male",
+        "Age": 19.0,
+        "Fare": 263.0,
+        "SurvivedLabel": "No"
+      },
+      {
+        "PassengerId": 89,
+        "Name": "Fortune, Miss. Mabel Helen",
+        "Pclass": 1,
+        "Sex": "female",
+        "Age": 23.0,
+        "Fare": 263.0,
+        "SurvivedLabel": "Yes"
+      },
+      {
+        "PassengerId": 342,
+        "Name": "Fortune, Miss. Alice Elizabeth",
+        "Pclass": 1,
+        "Sex": "female",
+        "Age": 24.0,
+        "Fare": 263.0,
+        "SurvivedLabel": "Yes"
+      },
+      {
+        "PassengerId": 439,
+        "Name": "Fortune, Mr. Mark",
+        "Pclass": 1,
+        "Sex": "male",
+        "Age": 64.0,
+        "Fare": 263.0,
+        "SurvivedLabel": "No"
+      },
+      {
+        "PassengerId": 312,
+        "Name": "Ryerson, Miss. Emily Borie",
+        "Pclass": 1,
+        "Sex": "female",
+        "Age": 18.0,
+        "Fare": 262.38,
+        "SurvivedLabel": "Yes"
+      },
+      {
+        "PassengerId": 743,
+        "Name": "Ryerson, Miss. Susan Parker \"Suzette\"",
+        "Pclass": 1,
+        "Sex": "female",
+        "Age": 21.0,
+        "Fare": 262.38,
+        "SurvivedLabel": "Yes"
+      },
+      {
+        "PassengerId": 119,
+        "Name": "Baxter, Mr. Quigg Edmond",
+        "Pclass": 1,
+        "Sex": "male",
+        "Age": 24.0,
+        "Fare": 247.52,
+        "SurvivedLabel": "No"
+      }
+    ],
+    "grouped_by_class_and_sex": [
+      {
+        "Pclass": 1,
+        "Sex": "female",
+        "passengers": 94,
+        "survivors": 91,
+        "survival_rate_pct": 96.81,
+        "avg_age": 34.65,
+        "median_fare": 82.66
+      },
+      {
+        "Pclass": 1,
+        "Sex": "male",
+        "passengers": 122,
+        "survivors": 45,
+        "survival_rate_pct": 36.89,
+        "avg_age": 41.06,
+        "median_fare": 41.26
+      },
+      {
+        "Pclass": 2,
+        "Sex": "female",
+        "passengers": 76,
+        "survivors": 70,
+        "survival_rate_pct": 92.11,
+        "avg_age": 28.7,
+        "median_fare": 22.0
+      },
+      {
+        "Pclass": 2,
+        "Sex": "male",
+        "passengers": 108,
+        "survivors": 17,
+        "survival_rate_pct": 15.74,
+        "avg_age": 30.68,
+        "median_fare": 13.0
+      },
+      {
+        "Pclass": 3,
+        "Sex": "female",
+        "passengers": 144,
+        "survivors": 72,
+        "survival_rate_pct": 50.0,
+        "avg_age": 21.68,
+        "median_fare": 12.47
+      },
+      {
+        "Pclass": 3,
+        "Sex": "male",
+        "passengers": 347,
+        "survivors": 47,
+        "survival_rate_pct": 13.54,
+        "avg_age": 26.1,
+        "median_fare": 7.92
+      }
+    ],
+    "grouped_by_embarked": [
+      {
+        "Embarked": "C",
+        "passengers": 168,
+        "survivors": 93,
+        "survival_rate_pct": 55.36,
+        "avg_fare": 59.95
+      },
+      {
+        "Embarked": "Q",
+        "passengers": 77,
+        "survivors": 30,
+        "survival_rate_pct": 38.96,
+        "avg_fare": 13.28
+      },
+      {
+        "Embarked": "S",
+        "passengers": 646,
+        "survivors": 219,
+        "survival_rate_pct": 33.9,
+        "avg_fare": 27.24
+      }
+    ],
+    "grouped_by_age_group": [
+      {
+        "AgeGroup": "Child",
+        "passengers": 69,
+        "survivors": 40,
+        "survival_rate_pct": 57.97,
+        "avg_fare": 31.54
+      },
+      {
+        "AgeGroup": "Teen",
+        "passengers": 70,
+        "survivors": 30,
+        "survival_rate_pct": 42.86,
+        "avg_fare": 33.45
+      },
+      {
+        "AgeGroup": "Young Adult",
+        "passengers": 514,
+        "survivors": 184,
+        "survival_rate_pct": 35.8,
+        "avg_fare": 26.5
+      },
+      {
+        "AgeGroup": "Adult",
+        "passengers": 216,
+        "survivors": 83,
+        "survival_rate_pct": 38.43,
+        "avg_fare": 44.66
+      },
+      {
+        "AgeGroup": "Senior",
+        "passengers": 22,
+        "survivors": 5,
+        "survival_rate_pct": 22.73,
+        "avg_fare": 41.37
+      }
+    ],
+    "grouped_by_has_cabin": [
+      {
+        "HasCabin": false,
+        "passengers": 687,
+        "survival_rate_pct": 29.99,
+        "avg_fare": 19.16
+      },
+      {
+        "HasCabin": true,
+        "passengers": 204,
+        "survival_rate_pct": 66.67,
+        "avg_fare": 76.14
+      }
+    ]
+  },
+  "numpy_vs_loop_benchmark": {
+    "formula": "sqrt(Fare^2 + Age^2) / FamilySize",
+    "dataset_elements": 891,
+    "dataset_mean_value": 33.8014,
+    "dataset_max_abs_diff": 0.0,
+    "benchmark_elements": 445500,
+    "repeat_factor": 500,
+    "python_loop_ms": 59.79,
+    "numpy_vectorised_ms": 5.461,
+    "speedup_factor": 10.95,
+    "results_match": true
+  }
+}
